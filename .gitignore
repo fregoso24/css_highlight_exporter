@@ -1,0 +1,7 @@
+﻿css_clips/
+logs/
+*.log
+*.bak
+*.dem
+gui_job.ps1
+gui_run.log
